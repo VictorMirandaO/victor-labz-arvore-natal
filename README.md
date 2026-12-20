@@ -1,6 +1,6 @@
 # 🎄 Árvore de Natal em Python — Victor Labz
 
-![Capa da árvore de Natal em Python](capa-arvore-natal-python.jpg)
+![Capa da árvore de Natal em Python](banner-arvore-natal.png)
 
 Uma árvore de Natal animada rodando só no terminal, feita em Python:
 neve caindo dos dois lados, bolinhas brilhando, LEDs correndo em espiral,
