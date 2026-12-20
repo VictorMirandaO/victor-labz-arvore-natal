@@ -48,3 +48,8 @@ letra entra junto.
 
 Código feito pelo Victor Labz. Compartilhe à vontade, mantendo o crédito.
 Feliz Natal! 🎅
+
+
+## Por que a música não vem junto?
+
+A música usada no vídeo é "Last Christmas", do Wham!, e ela tem direitos autorais — por isso o MP3 e a letra completa **não** acompanham este repositório. Aqui fica só o código, que é meu. Para rodar igual ao vídeo, coloque sua própria cópia da música e monte seu arquivo de letra sincronizada a partir do modelo `letra.lrc`. No Instagram/TikTok, use a música pela biblioteca da própria plataforma.
