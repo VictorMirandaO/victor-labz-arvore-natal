@@ -1,0 +1,7 @@
+V4
+- A saudação FELIZ NATAL entra automaticamente quando a última palavra termina.
+- Foi adicionado suporte ao Enhanced LRC, com timestamp individual por palavra.
+- A palavra atual recebe destaque em negrito, mantendo as cores semânticas.
+- Novo sincronizador interativo: ouve o MP3 e registra uma palavra a cada toque na barra de espaço.
+- A sequência intensa de fogos começa quando as letras terminam e continua após a música.
+- O LRC tradicional continua disponível como alternativa.
